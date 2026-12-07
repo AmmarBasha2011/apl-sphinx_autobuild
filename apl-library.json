@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_autobuild",
+  "package": "sphinx-autobuild",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_autobuild — مكتبة sphinx_autobuild للغة APL للغة APL",
+  "description": "مكتبة sphinx_autobuild للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_autobuild.",
+  "entry": "sphinx_autobuild_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-autobuild"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_autobuild"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_autobuild"
+}
